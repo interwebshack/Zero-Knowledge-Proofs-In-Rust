@@ -5,6 +5,11 @@ This Zero-Knowledge Proof course in Rust is designed to learn how to implement a
 
 [Link to the Course Repository](https://github.com/gagiuntoli/zkp-ch-udemy-course)  
 
-# Instructions
+## Instructions
 This course uses a OCI Container image so development during the course will be in Linux.  
 
+## Chaum-Pedersen ZKP Protocol
+
+* [Stack Overflow discussion about Chaum-Pedersen Protocol](https://crypto.stackexchange.com/questions/99262/chaum-pedersen-protocol)  
+* [Formal derivation of the Chaum-Pedersen Protocol](https://www.cs.umd.edu/~waa/414-F11/IntroToCrypto.pdf)  
+* [Slides](./documentation/slides.pdf)  
